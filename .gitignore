@@ -1,0 +1,16 @@
+# Node Modules
+node_modules/
+
+# Environment variables file
+.env
+.idea
+
+cert/
+
+storage/
+
+src/services/testService.js
+src/controllers/testController.js
+
+docker-compose.yml
+Dockerfile
